@@ -40,7 +40,7 @@ def enviar_mensaje_automatico():
                 print("❌ Error con", numero, e)
 
 # ✅ Enviar mensaje directo a tu número desde un endpoint
-@app.get("/enviar_a_mi_numero/")
+@app.get("/")
 def enviar_a_mi_numero():
     try:
         mensaje = "🚀 Hola Eduardo, mensaje desde la ruta manual."
