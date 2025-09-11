@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Notifipay - Interfaz Web</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <img src="/static/imagen/logo.png" alt="Notifipay Logo" class="logo">
+        <h1>🚀 Bienvenido a Notifipay</h1>
+        <p>Envía recordatorios automáticos por WhatsApp con tu API.</p>
+        <div class="buttons">
+            <button onclick="toggleNotificaciones()">🔔 ON/OFF Notificaciones</button>
+            <button onclick="enviarPrueba()">✉️ Enviar mensaje de prueba</button>
+        </div>
+        <h2>📌 Recordatorios fijos</h2>
+        <ul id="listaFijos"></ul>
+
+        <h2>💡 Crear recordatorio</h2>
+        <form id="formRecordatorio">
+            <input type="text" id="numero" placeholder="Número (ej: 18294533899)" required>
+            <input type="datetime-local" id="fecha" required>
+            <input type="text" id="mensaje" placeholder="Mensaje" required>
+            <button type="submit">➕ Crear Recordatorio</button>
+        </form>
+
+        <h2>📋 Recordatorios programados</h2>
+        <ul id="listaRecordatorios"></ul>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
